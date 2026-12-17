@@ -54,7 +54,7 @@ Defines:
 See the [BSP Setttings][settings] for additional board specific configuration settings.
 
 ## Default linker scripts
-The default linker scripts define a lot of different regions so this document is intended to explain their 
+The default linker scripts define a lot of different regions so this document is intended to explain their
 purposes. The analysis will be done per memory area.
 
 ### ITCM
@@ -103,7 +103,7 @@ These files are:
 * `cymem_gnu_CM33_S_0.ld`, `cymem_gnu_CM33_0.ld`, `cymem_gnu_CM55_0.ld`: these three files contain all the defines for the regions in the memory configurator but have the ld extension to be easily picked up and integrated in the linker scripts for the GCC_ARM and LLVM_ARM toolchain
 * `cymem_gnu_regions_CM33_S_0.ld`, `cymem_gnu_regions_CM33_0.ld`, `cymem_gnu_regions_CM55_0.ld`: these three files contain all the MEMORY regions information as needed by the GCC_ARM and LLVM_ARM linkers to partition the memory correctly.
 * `cymem_ilinkarm_CM33_S_0.ld`, `cymem_ilinkarm_CM33_0.ld`, `cymem_ilinkarm_CM55_0.ld`: these three files contain all the defines for the regions in the memory onfigurator but have the icf extension to be easily picked up and integrated in the linker scripts for the IAR toolchain.
-* `cymem_ilinkarm_regions_CM33_S_0.ld`, `cymem_ilinkarm_regions_CM33_0.ld`, `cymem_ilinkarm_regions_CM55_0.ld` : these three files contain all the memory regions 
+* `cymem_ilinkarm_regions_CM33_S_0.ld`, `cymem_ilinkarm_regions_CM33_0.ld`, `cymem_ilinkarm_regions_CM55_0.ld` : these three files contain all the memory regions
 information as needed by the IAR linkers to partition the memory correctly.
 
 ## Note on memory aliases

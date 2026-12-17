@@ -1,6 +1,6 @@
 {
     "core": {
-        "version": "1.5.0.1211"
+        "version": "1.6.0.1334"
     },
     "opt": {
         "props": {
@@ -53,7 +53,7 @@
                 "bt-fw-qtl-cyw55512": "latest-v1.X",
                 "core-lib": "latest-v1.X",
                 "core-make": "latest-v3.X",
-                "mtb-dsl-pse8x6": "release-v1.0.0",
+                "mtb-dsl-pse8x6": "release-v1.3.0",
                 "se-rt-services-utils": "release-v1.4.0"
             },
             "flow_version": "2.0",
